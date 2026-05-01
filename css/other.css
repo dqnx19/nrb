@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    white-space: nowrap;
+    font-family: 'Lexend', sans-serif;
+    color: white;
+}
+
+body,
+html {
+    min-width: 100vw;
+    min-height: 100vh;
+    overflow-x: auto;
+    background-color: #0A0A0B;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    background-color: #26292f;
+    z-index: 1000;
+}
+
+main {
+    margin-top: 125px;
+    margin-left: 300px;
+    margin-right: 300px
+}
+
+header img,
+nav img {
+    margin-left: 100px;
+    width: 64px;
+    height: 64px;
+    margin-top: 18px;
+}
