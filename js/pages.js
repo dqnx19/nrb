@@ -1,7 +1,7 @@
 const main = document.querySelector("main");
 
 document.querySelector("header").innerHTML = `
-<img src="img/icons/favicon.svg">
+<img src="img/icons/logo.svg">
 <button onclick="showHome()">Home Page</button>
 `
 function showHome() {
