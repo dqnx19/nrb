@@ -1,6 +1,7 @@
 const main = document.querySelector("main");
 
 document.querySelector("header").innerHTML = `
+<div class="app-drawer-wrapper"></div>
 <img src="img/icons/logo.svg">
 <button onclick="showHome()">Home Page</button>
 `
