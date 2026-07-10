@@ -1,17 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 64 64">
+     width="512" height="512"
+     viewBox="0 0 512 512">
 
-    <rect width="64" height="64" rx="14" fill="#ffffff" />
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@900&display=swap');
+    ]]></style>
+    <linearGradient id="gradient">
+      <stop offset="0%" stop-color="#a600ff"/>
+      <stop offset="100%" stop-color="#00aaff"/>
+    </linearGradient>
+  </defs>
 
-    <text x="50%" y="50%"
+  <rect width="512" height="512" fill="transparent"/>
+
+  <text x="50%" y="50%"
         text-anchor="middle"
         dominant-baseline="middle"
         font-family="Lexend, sans-serif"
-        font-size="30"
-        font-weight="900"
-        fill="#ff0000">
-        B
-    </text>
+        font-size="300"
+        fill="url(#gradient)"
+        font-weight="900">
+    B
+  </text>
 
 </svg>

@@ -6,6 +6,7 @@ setFavicon("img/icons/favicon.svg")
 
 importCSSFromList([
     "https://web-ui.nether.click/components/css/all.css",
+    "https://web-ui.nether.click/components/css/payment-terminal.css",
     "https://web-ui.nether.click/components/css/body.css",
     "https://web-ui.nether.click/components/css/header.css",
     "https://web-ui.nether.click/components/css/main.css",
@@ -13,7 +14,6 @@ importCSSFromList([
     "https://web-ui.nether.click/components/css/section.css",
     "https://web-ui.nether.click/components/css/headings.css",
     "https://web-ui.nether.click/fonts/lexend/lexend.css",
-    "https://web-ui.nether.click/components/css/logo.css",
     "https://web-ui.nether.click/components/css/app-drawer.css",
     "https://web-ui.nether.click/components/css/grouped-list.css"
 ])
